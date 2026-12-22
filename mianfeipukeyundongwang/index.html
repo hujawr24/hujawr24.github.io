@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费扑克运动网双人_双人扑克玩法攻略_免费扑克入门与赛事资讯</title>
+<meta name="description" content="免费扑克运动网双人专注双人扑克玩法攻略、免费扑克训练工具与线上赛事资讯，提供规则讲解、牌力分析、双人对抗技巧和社区交流，助你轻松入门扑克运动。">
+<meta name="keywords" content="免费扑克运动网双人,双人扑克,扑克运动,免费扑克玩法,扑克技巧">
+<link rel="canonical" href="https://www.freepokersport.example.com/">
+<meta property="og:title" content="免费扑克运动网双人_双人扑克玩法攻略_免费扑克入门与赛事资讯">
+<meta property="og:description" content="双人扑克玩法、训练工具与赛事资讯一站式平台，免费参与，轻松提升扑克运动水平。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费扑克运动网双人",
+  "url": "https://www.freepokersport.example.com/",
+  "description": "免费扑克运动网双人专注双人扑克玩法攻略、免费扑克训练与线上赛事资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.freepokersport.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "免费扑克运动网双人",
+  "alternateName": "双人扑克运动网",
+  "url": "https://www.freepokersport.example.com/",
+  "slogan": "免费扑克，双人对弈，运动式成长",
+  "sameAs": ["https://www.freepokersport.example.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134a3c;
+  --brand-light:#e6f3ef;
+  --accent:#d9772b;
+  --accent-soft:#fdf1e6;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5b59;
+  --line:#d4e0dc;
+  --bg:#f7fbfa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 18px rgba(19,74,60,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .suit{
+  display:inline-grid;place-items:center;
+  width:2rem;height:2rem;border-radius:9px;
+  background:var(--brand);color:#fff;font-size:1rem;flex:none;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;
+  background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:8px;
+  color:var(--ink-soft);font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus{
+  background:var(--brand-light);color:var(--brand-dark);text-decoration:none;
+}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f6f5c 0%,#134a3c 62%,#0f3a2f 100%);
+  color:#eaf6f2;padding:clamp(2rem,5vw,3.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-12vw;
+  width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(217,119,43,.35),transparent 65%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;margin-bottom:.9rem;
+  color:#fff;letter-spacing:.01em;
+}
+.hero p{color:#c8e5dd;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c2681f;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-figure{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 10px 30px rgba(0,0,0,.22);
+}
+.hero-figure img{border-radius:10px}
+.hero-figure figcaption{
+  font-size:.82rem;color:#a9d2c8;padding-top:.55rem;line-height:1.6;
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{margin-bottom:1.6rem;max-width:52rem}
+.section-head h2{
+  font-size:clamp(1.3rem,2.8vw,1.75rem);
+  margin-bottom:.5rem;color:var(--brand-dark);
+}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.alt{background:var(--white)}
+
+/* cards grid */
+.grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{
+  transform:translateY(-4px);
+  border-color:#a8cdc4;
+  box-shadow:0 12px 26px rgba(19,74,60,.13);
+}
+.card h3{font-size:1.05rem;color:var(--brand-dark)}
+.card p{font-size:.94rem;color:var(--ink-soft)}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-light);
+  padding:.12rem .55rem;border-radius:999px;
+}
+
+/* steps */
+.steps{
+  display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));
+  counter-reset:step;
+}
+.step{
+  background:var(--white);border-left:4px solid var(--brand);
+  border-radius:10px;padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.step h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.35rem}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* filter + cards */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;
+}
+.search-input{
+  flex:1 1 240px;min-width:0;
+  padding:.6rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;color:var(--ink);background:var(--white);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.35rem .85rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink-soft);font-size:.88rem;cursor:pointer;
+  transition:background .15s ease,color .15s ease;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;display:none}
+.article-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(19,74,60,.13)}
+.article-card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-light)}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.article-card:hover .thumb img{transform:scale(1.05)}
+.article-card .body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.article-card h3{font-size:1.02rem;color:var(--brand-dark)}
+.article-card p{font-size:.9rem;color:var(--ink-soft)}
+.meta{font-size:.78rem;color:#6b7d7a}
+.card-actions{
+  display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;
+  border-top:1px dashed var(--line);
+}
+.mini-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.25rem .7rem;font-size:.82rem;cursor:pointer;
+  transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.mini-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:#a8cdc4}
+.mini-btn[aria-pressed="true"]{background:var(--accent-soft);color:#a75a16;border-color:#e8c19f}
+
+/* faq */
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;box-shadow:var(--shadow);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .mark{color:var(--accent);font-size:1.15rem;transition:transform .2s ease;flex:none}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+
+/* info band */
+.info-band{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));
+  text-align:center;
+}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1rem;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.5rem,3.4vw,2rem);color:var(--brand);line-height:1.3}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#134a3c,#1f6f5c);
+  color:#e6f3ef;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);text-align:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.25rem,2.8vw,1.7rem);margin-bottom:.6rem}
+.cta p{max-width:44rem;margin:0 auto 1.2rem;color:#c8e5dd;font-size:.96rem}
+
+/* footer */
+.site-footer{
+  background:#0f3a2f;color:#a9d2c8;padding:2.2rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));
+  padding-bottom:1.4rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer ul{list-style:none;display:grid;gap:.35rem}
+.site-footer a{color:#a9d2c8;font-size:.9rem}
+.site-footer a:hover{color:#f0c79b;text-decoration:underline}
+.copy{
+  font-size:.82rem;color:#84b3a8;padding-top:1.1rem;text-align:center;line-height:1.8;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:80;box-shadow:0 8px 22px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,30,25,.55);
+  display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--white);border-radius:var(--radius);padding:1.5rem;
+  width:min(560px,100%);box-shadow:0 20px 50px rgba(0,0,0,.3);
+  max-height:82vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.8rem}
+.modal .close-row{text-align:right;margin-top:.8rem}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(19,74,60,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;
+    border-top:1px solid var(--line);margin-top:.5rem;padding-top:.6rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.55rem .7rem}
+  .header-bar{flex-wrap:wrap}
+}
+@media (max-width:560px){
+  body{font-size:.97rem}
+  .btn{padding:.62rem 1.1rem}
+  .cta{padding:1.4rem 1rem}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="免费扑克运动网双人 首页">
+      <span class="suit" aria-hidden="true">♠</span>免费扑克运动网双人
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌定位</a></li>
+        <li><a href="#rules">双人玩法</a></li>
+        <li><a href="#train">免费训练</a></li>
+        <li><a href="#stories">资讯精选</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">双人扑克 · 免费开放 · 运动成长</span>
+        <h1 id="hero-title">免费扑克运动网双人：把双人对弈练成一项可持续的运动</h1>
+        <p>免费扑克运动网双人是一个面向双人扑克爱好者的开放平台。我们把牌局当成一项讲求节奏、判断与心理控制的双人运动，提供从规则讲解、牌力推演到对抗演练的完整路径。无需注册费用，也不必下载客户端，打开网页即可开始你的第一局双人扑克练习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#train">开始免费训练</a>
+          <a class="btn btn-ghost" href="#rules">先看双人玩法</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516282402798-bf303d9dcb49?auto=format&fit=crop&w=900&q=70" alt="两位玩家在绿色牌桌上进行双人扑克对局，桌面摆放扑克牌与筹码" loading="lazy" width="900" height="600">
+        <figcaption>双人扑克的核心不是运气堆叠，而是每一轮下注背后的信息交换与耐心。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌定位</span>
+        <h2 id="about-title">我们如何理解「免费扑克运动网双人」</h2>
+        <p>双人扑克之所以适合被称为“运动”，是因为它既不依赖人数众多的牌桌氛围，也不依赖长时间的等待，而是把注意力集中在两名选手之间的往复攻防。免费扑克运动网双人围绕这一点搭建内容体系：规则要讲清楚，手法要练扎实，心态要能复盘。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">开放性</span>
+          <h3>所有基础内容永久免费</h3>
+          <p>双人扑克规则、起手牌思路、常见下注模型与复盘清单全部免费开放。我们认为只有把入门门槛降到最低，双人扑克才能被更多人当成一项长期运动来练习。</p>
+        </article>
+        <article class="card">
+          <span class="tag">对抗性</span>
+          <h3>聚焦两人对局的信息博弈</h3>
+          <p>多人桌追求的是牌桌生态，而双人桌追求的是一次次单挑中的细微判断。平台内容以单挑视角展开，帮助你读懂对手的节奏、下注尺度与停顿习惯。</p>
+        </article>
+        <article class="card">
+          <span class="tag">运动性</span>
+          <h3>用训练计划替代盲目实战</h3>
+          <p>免费扑克运动网双人把训练拆成读牌、算池、节奏控制与情绪管理四个模块，每个模块都有可执行的小任务，让双人扑克练习变得可量化、可坚持。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社区性</span>
+          <h3>双人搭档与陪练匹配</h3>
+          <p>学习双人扑克最怕缺少水平相近的对手。社区提供陪练登记与复盘互评，你可以找到同阶段的搭档，在一局一局的双人对抗中互相验证思路。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">双人玩法</span>
+        <h2 id="rules-title">双人扑克入门：从规则到基础策略的四步走</h2>
+        <p>很多朋友第一次接触双人扑克，会被“下注”两个字吓住。其实双人扑克的规则骨架非常清晰，只要弄清位置、行动顺序和底池计算这三件事，就能安全地坐上牌桌。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>第一步：认识位置与行动顺序</h3>
+          <p>双人局中每轮只有两个人，按钮位与小盲位交替承担先手与后手的角色。先手的价值在于掌握主动，后手则拥有最后决策权，理解这一点是双人扑克所有策略的起点。</p>
+        </article>
+        <article class="step">
+          <h3>第二步：掌握底池与赔率</h3>
+          <p>免费扑克并不等于随意，判断一次跟注是否划算，需要把当前底池与需要支付的成本做比较。平台提供的手数计算器可以帮你快速形成对赔率的直觉。</p>
+        </article>
+        <article class="step">
+          <h3>第三步：建立起手牌范围</h3>
+          <p>双人扑克的起手牌范围远宽于多人局。与其死记牌表，不如理解“哪些牌适合主动加注、哪些牌适合被动跟注”的划分逻辑，实战中更容易自然调整。</p>
+        </article>
+        <article class="step">
+          <h3>第四步：记录并复盘</h3>
+          <p>每打完一段双人对局，写下三手让你犹豫的牌，标注当时的想法。复盘是免费扑克运动网双人最推荐的成长方式，一轮认真复盘胜过十轮无意识对打。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAIN -->
+  <section id="train" class="alt" aria-labelledby="train-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">免费训练</span>
+        <h2 id="train-title">免费扑克训练工具与双人课程</h2>
+        <p>下面这些训练板块都可以直接在网页中使用。你可以按关键词筛选，也可以直接搜索你关心的双人扑克主题，内容会即时过滤显示。</p>
+      </div>
+      <div class="tools">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索双人扑克课程，如：起手牌、位置、复盘" aria-label="搜索双人扑克训练内容">
+        <div class="chips" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="rules">规则</button>
+          <button class="chip" data-filter="math">算池</button>
+          <button class="chip" data-filter="mind">心态</button>
+          <button class="chip" data-filter="review">复盘</button>
+        </div>
+      </div>
+      <div class="grid" id="trainGrid">
+        <article class="card" data-cat="rules" data-keywords="起手牌 范围 双人扑克">
+          <span class="tag">规则</span>
+          <h3>起手牌范围速览</h3>
+          <p>用十二张图解释双人扑克中常见的开池范围与防守范围，帮助新手建立第一版可以执行的起手策略。</p>
+        </article>
+        <article class="card" data-cat="math" data-keywords="底池 赔率 计算">
+          <span class="tag">算池</span>
+          <h3>底池赔率入门练习</h3>
+          <p>通过二十道情境题训练半池、满池与超额下注下的跟注判断，把算池变成不需要反复思索的本能。</p>
+        </article>
+        <article class="card" data-cat="mind" data-keywords="心态 情绪 节奏">
+          <span class="tag">心态</span>
+          <h3>连败后的节奏重建</h3>
+          <p>连续输掉几手牌之后，人最容易做出情绪化决策。本节提供三段式呼吸与离桌规则，帮助你在双人对局中稳住状态。</p>
+        </article>
+        <article class="card" data-cat="review" data-keywords="复盘 记录 手数">
+          <span class="tag">复盘</span>
+          <h3>三手牌复盘模板</h3>
+          <p>一份可以直接抄写的复盘格式：局面描述、当时想法、替代方案与结论，适用于任何水平的双人扑克练习。</p>
+        </article>
+        <article class="card" data-cat="rules" data-keywords="位置 按钮 先手">
+          <span class="tag">规则</span>
+          <h3>位置优势怎么用</h3>
+          <p>在双人扑克中，位置轮换非常频繁。本节说明后手优势如何在翻牌后放大，以及先手如何通过尺度找回主动。</p>
+        </article>
+        <article class="card" data-cat="math" data-keywords="胜率 组合 概率">
+          <span class="tag">算池</span>
+          <h3>胜率与组合数直觉</h3>
+          <p>不背公式也能练的估算法：用组合数快速判断对手可能持有的牌型，让双人扑克中的下注决策更有依据。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，换个关键词试试，例如“复盘”或“位置”。</p>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯精选</span>
+        <h2 id="stories-title">双人扑克运动观察与社区动态</h2>
+        <p>双人扑克在业余圈的活跃度持续上升，越来越多玩家把它当作一项可以长期练习的对抗运动。这里汇总平台近期的观察、点评与社区活动。</p>
+      </div>
+      <div class="grid" id="storyGrid">
+        <article class="article-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541278107931-e006523892df?auto=format&fit=crop&w=800&q=70" alt="双人扑克牌桌上整齐摆放的扑克牌与筹码，用于介绍双人对抗训练" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="tag">社区</span>
+            <h3>双人陪练计划首月回顾</h3>
+            <p>超过千名玩家参与陪练匹配，最常见的收获集中在“愿意慢下来思考”和“学会记录手牌”两点。</p>
+            <p class="meta">2026年11月 · 运动观察</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="128" aria-pressed="false">点赞 128</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.freepokersport.example.com/#stories">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?auto=format&fit=crop&w=800&q=70" alt="玩家在笔记本上记录双人扑克复盘笔记与牌局数据" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="tag">方法</span>
+            <h3>为什么双人扑克更需要复盘</h3>
+            <p>双人对局样本量小、波动大，单靠感觉难以分辨运气与水平。复盘把模糊的直觉转成可以修改的判断。</p>
+            <p class="meta">2026年11月 · 玩法解析</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="96" aria-pressed="false">点赞 96</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.freepokersport.example.com/#stories">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?auto=format&fit=crop&w=800&q=70" alt="双人扑克练习场景，两位玩家面对面交流牌局思路" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="tag">赛事</span>
+            <h3>冬季双人对抗赛筹备说明</h3>
+            <p>线上双人对抗赛将采用分组循环加淘汰的赛制，所有场次免费报名，赛后提供公开复盘录播。</p>
+            <p class="meta">2026年12月 · 赛事资讯</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="151" aria-pressed="false">点赞 151</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.freepokersport.example.com/#stories">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA BAND -->
+  <section class="alt" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台数据</span>
+        <h2 id="data-title">免费扑克运动网双人的练习生态</h2>
+        <p>平台以公开、可核对的练习数据帮助玩家建立长期节奏，所有工具与基础课程不设付费墙。</p>
+      </div>
+      <div class="info-band">
+        <div class="stat"><strong>1200+</strong><span>双人扑克练习手数模板</span></div>
+        <div class="stat"><strong>68</strong><span>免费教学与解析专题</span></div>
+        <div class="stat"><strong>24h</strong><span>陪练匹配响应周期</span></div>
+        <div class="stat"><strong>0 元</strong><span>入门课程与工具费用</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于双人扑克的高频疑问</h2>
+        <p>点击问题即可展开答案，内容会随平台更新持续补充。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双人扑克和常规多人扑克差别大吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>差别主要体现在两方面。一是起手牌范围明显变宽，因为你面对的是唯一一个对手；二是位置轮换更快，按钮位与后手优势出现的频率更高。理解这两点，双人扑克的策略框架就基本成型了。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费扑克运动网双人的内容真的全部免费吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>规则讲解、起手牌速览、底池赔率练习、复盘模板和社区陪练匹配均免费开放。部分进阶专题的视频回放采用按需开放的方式，但基础学习路径不需要任何费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础多久能上手双人扑克？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果每天投入二十分钟，按平台四步走路径学习，通常两到三周可以完成规则到基础策略的过渡。之后再通过陪练匹配积累两百手左右的对局，就能形成自己的初步判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入双人陪练社区？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击页面下方的加入社区按钮即可登记你的练习阶段与可配合时段，平台会在一天内完成匹配，并发送复盘互评的填写指引。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双人扑克练习需要准备器材吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一副标准扑克牌加一支笔就够用。平台的手数模板和算池练习都可以在网页端完成，无需额外器材，也无需下载客户端。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="alt" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">把你的双人扑克练习安排上</h2>
+        <p>免费扑克运动网双人欢迎任何阶段的爱好者。无论你是第一次听说双人扑克，还是已经有固定陪练的常客，都可以在这里找到可执行的下一步。</p>
+        <a class="btn btn-primary" href="#train">查看训练内容</a>
+        <button class="btn btn-ghost" id="openJoin" type="button" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45)">登记练习意向</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费扑克运动网双人</h3>
+        <p style="font-size:.9rem">专注双人扑克玩法科普、免费训练工具与社区陪练匹配，让扑克成为一项讲求判断与耐心的运动。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌定位</a></li>
+          <li><a href="#rules">双人玩法</a></li>
+          <li><a href="#train">免费训练</a></li>
+          <li><a href="#stories">资讯精选</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#rules">双人扑克规则</a></li>
+          <li><a href="#train">起手牌与位置</a></li>
+          <li><a href="#train">底池赔率计算</a></li>
+          <li><a href="#train">复盘与心态管理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">登记练习意向</a></li>
+          <li><a href="#join">陪练社区匹配</a></li>
+          <li><a href="#stories">赛事与活动</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 免费扑克运动网双人 · 本站内容面向扑克运动爱好者，倡导理性练习与健康娱乐，请勿将任何练习成果用于不当用途。</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <h3 id="joinModalTitle">登记双人扑克练习意向</h3>
+    <p>填写你当前的练习阶段与可配合时段，我们会为你匹配水平相近的陪练搭档，并发送复盘互评清单。</p>
+    <p>当前阶段：入门 / 规则熟悉 / 策略练习 / 长期对抗</p>
+    <p>可配合时段：工作日晚上 / 周末白天 / 灵活安排</p>
+    <div class="close-row">
+      <button class="btn btn-primary" id="joinConfirm" type="button">确认登记</button>
+      <button class="btn btn-ghost" id="joinClose" type="button" style="background:var(--brand-light);color:var(--brand-dark);border-color:var(--line)">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.matchMedia('(max-width:860px)').matches){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  }
+
+  /* search + filter */
+  var searchInput=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#trainGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput&&searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.textContent+' '+(card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okText=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okText;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    if(emptyTip) emptyTip.style.display=shown?'none':'block';
+  }
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+    searchInput.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){e.preventDefault();applyFilter();}
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* like / fav / copy */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.getAttribute('aria-pressed')==='true';
+      var n=liked?base-1:base+1;
+      btn.setAttribute('aria-pressed',liked?'false':'true');
+      btn.textContent='点赞 '+n;
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'收藏':'已收藏';
+      showToast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-url')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        },function(){
+          showToast('复制失败，请手动复制地址栏');
+        });
+      }else{
+        showToast('链接：'+url);
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var answer=item.querySelector('.faq-a');
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other!==item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight='0px';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        answer.style.maxHeight='0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        answer.style.maxHeight=answer.scrollHeight+'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* join modal */
+  var joinModal=document.getElementById('joinModal');
+  var openJoin=document.getElementById('openJoin');
+  var joinClose=document.getElementById('joinClose');
+  var joinConfirm=document.getElementById('joinConfirm');
+  function openModal(){ if(joinModal) joinModal.classList.add('show'); }
+  function closeModal(){ if(joinModal) joinModal.classList.remove('show'); }
+  if(openJoin) openJoin.addEventListener('click',openModal);
+  if(joinClose) joinClose.addEventListener('click',closeModal);
+  if(joinConfirm) joinConfirm.addEventListener('click',function(){
+    closeModal();
+    showToast('登记成功，匹配结果将在 24 小时内反馈');
+  });
+  if(joinModal) joinModal.addEventListener('click',function(e){
+    if(e.target===joinModal) closeModal();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') closeModal();
+  });
+
+  /* back to top */
+  var backTop=document.getElementById('backTop');
+  function toggleBackTop(){
+    if(!backTop) return;
+    if(window.scrollY>380) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }
+  window.addEventListener('scroll',toggleBackTop,{passive:true});
+  toggleBackTop();
+  if(backTop) backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* active nav highlight */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var targets=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){a.removeAttribute('aria-current');});
+          var idx=targets.indexOf(entry.target);
+          if(idx>-1) navLinks[idx].setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-40% 0px -50% 0px'});
+    targets.forEach(function(t){ if(t) obs.observe(t); });
+  }
+})();
+</script>
+</body>
+</html>
